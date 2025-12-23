@@ -1,0 +1,5 @@
+Ram Thapa,ram@gmail.com,PHP|Java|MySQL
+Sita Sharma,sita123@email.com,HTML|CSS|JavaScript
+John Doe,john.doe@mail.com,Python|Data Analysis|Machine Learning
+NirbhayaThapa,NP03CS4A240109@heraldcollege.edu.np,Coding|Cricket|Table Tennis
+NirbhayaThapa,NP03CS4A240109@heraldcollege.edu.np,Coding|Cricket|Table Tennis
